@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Bài 4 - Modal & Tab</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #f8f9fa;
+    }
+    .nav-tabs .nav-link.active {
+      background-color: #0d6efd;
+      color: #fff;
+    }
+  </style>
+</head>
+
+<body class="p-4">
+
+<!-- NỘI DUNG CHÍNH -->
+<div class="container mt-3">
+  <h3>Bài tập ứng dụng Modal cho Tài khoản</h3>
+
+  <button type="button" class="btn btn-primary"
+          data-bs-toggle="modal" data-bs-target="#myModal">
+    Tài khoản
+  </button>
+</div>
+
+<!-- MODAL -->
+<div class="modal fade" id="myModal">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+
+      <!-- HEADER -->
+      <div class="modal-header">
+        <h4 class="modal-title">ĐĂNG NHẬP / ĐĂNG KÝ</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- BODY -->
+      <div class="modal-body">
+
+        <!-- TAB -->
+        <ul class="nav nav-tabs mb-3">
+          <li class="nav-item">
+            <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#login">
+              Đăng nhập
+            </button>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#register">
+              Đăng ký
+            </button>
+          </li>
+        </ul>
+
+        <div class="tab-content">
+
+          <!-- TAB ĐĂNG NHẬP -->
+          <div class="tab-pane fade show active" id="login">
+            <div class="mb-3">
+              <label>Email</label>
+              <input class="form-control" placeholder="Nhập email">
+            </div>
+
+            <div class="mb-3">
+              <label>Mật khẩu</label>
+              <input type="password" class="form-control" placeholder="Nhập mật khẩu">
+            </div>
+
+            <button class="btn btn-primary">Đăng Nhập</button>
+          </div>
+
+          <!-- TAB ĐĂNG KÝ -->
+          <div class="tab-pane fade" id="register">
+            <div class="mb-2">
+              <label>Họ và Tên</label>
+              <input class="form-control" placeholder="Nhập họ và tên">
+            </div>
+
+            <div class="mb-2">
+              <label>Email</label>
+              <input class="form-control" placeholder="Nhập email">
+            </div>
+
+            <div class="mb-2">
+              <label>Số điện thoại</label>
+              <input class="form-control" placeholder="Nhập số điện thoại">
+            </div>
+
+            <div class="mb-2">
+              <label>Mật khẩu</label>
+              <input type="password" class="form-control">
+            </div>
+
+            <div class="mb-2">
+              <label>Xác nhận mật khẩu</label>
+              <input type="password" class="form-control">
+            </div>
+
+            <div class="mb-2">
+              <input type="radio" name="gt"> Nam
+              <input type="radio" name="gt" class="ms-3"> Nữ
+            </div>
+
+            <div class="mb-2">
+              <select class="form-select">
+                <option>Tiếng Việt</option>
+                <option>English</option>
+              </select>
+            </div>
+
+            <div class="form-check mb-3">
+              <input type="checkbox" class="form-check-input">
+              <label class="form-check-label">
+                Tôi đồng ý với điều khoản
+              </label>
+            </div>
+
+            <button class="btn btn-primary">Đăng ký</button>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
